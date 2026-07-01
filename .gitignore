@@ -1,0 +1,7 @@
+.DS_Store
+*.tmp
+*.log
+
+# Keep third-party/source inspiration images local unless rights are confirmed.
+name-avatar/assets/reference-cute/source-*.jpg
+name-avatar/assets/reference-abstract/source-*.jpg

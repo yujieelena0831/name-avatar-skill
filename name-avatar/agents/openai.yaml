@@ -1,0 +1,6 @@
+interface:
+  display_name: "Name Avatar"
+  short_description: "Create safe cute or abstract avatars from names"
+  default_prompt: "Use $name-avatar to generate a fun 1:1 avatar from my name."
+policy:
+  allow_implicit_invocation: true
