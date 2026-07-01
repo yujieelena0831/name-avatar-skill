@@ -1,5 +1,5 @@
 # Name Avatar Skill
-
+一个用名字、昵称、网名生成趣味头像的 Codex Skill，支持可爱风、抽象风和背景色选择。
 `name-avatar` is a Codex skill for generating safe, fun 1:1 avatar images from a user's real name, English name, nickname, handle, or screen name.
 
 The skill always asks the user to choose style and background color before generation. In Codex environments that support choice UI, it should present these as point-and-click choices to keep the flow low-friction.
